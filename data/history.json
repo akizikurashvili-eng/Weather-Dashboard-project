@@ -1,0 +1,51 @@
+[
+    {
+        "city_name": "Kutaisi",
+        "temperature": 28.2,
+        "wind": 9.8,
+        "weather_code": 0,
+        "timestamp": "2026-07-01T13:30"
+    },
+    {
+        "city_name": "Tbilisi",
+        "temperature": 31.0,
+        "wind": 11.3,
+        "weather_code": 0,
+        "timestamp": "2026-07-01T13:30"
+    },
+    {
+        "city_name": "Batumi",
+        "temperature": 25.6,
+        "wind": 6.8,
+        "weather_code": 0,
+        "timestamp": "2026-07-01T13:30"
+    },
+    {
+        "city_name": "Vani",
+        "temperature": 27.7,
+        "wind": 8.6,
+        "weather_code": 2,
+        "timestamp": "2026-07-01T13:30"
+    },
+    {
+        "city_name": "Warsaw",
+        "temperature": 29.1,
+        "wind": 3.6,
+        "weather_code": 3,
+        "timestamp": "2026-07-01T13:45"
+    },
+    {
+        "city_name": "Warsaw",
+        "temperature": 29.5,
+        "wind": 8.6,
+        "weather_code": 1,
+        "timestamp": "2026-07-01T14:45"
+    },
+    {
+        "city_name": "Rustavi",
+        "temperature": 30.9,
+        "wind": 6.2,
+        "weather_code": 0,
+        "timestamp": "2026-07-01T15:00"
+    }
+]
